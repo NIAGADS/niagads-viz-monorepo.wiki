@@ -17,7 +17,7 @@ Then you can run this script to get everything set up.
 $ npx create-next-app@latest <project-name>
 ```
 
-This will create the app in a directory named whatever you put for <project-name>.
+This will create the app in a directory named whatever you put for `<project-name>`.
 
 When you run the script, a bunch of prompts will come up -- I mostly used the defaults, but you can pick and choose based on what you want your project to have.
 
