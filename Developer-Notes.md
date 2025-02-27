@@ -1,5 +1,13 @@
 # Notes for Developers creating on the `niagads-viz-monorepo` packages
 
+## `lerna`
+
+To build sequentially, run
+
+```bash
+lerna run build --concurrency 1
+```
+
 ## `tailwindcss`
 
 * Required version: ^4.0
