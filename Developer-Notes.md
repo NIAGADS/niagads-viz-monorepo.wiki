@@ -35,6 +35,10 @@ Solutions:
 
 * Required version: ^2.7.2
 
+### Resources
+
+* https://storybook.heroui.com/
+
 ### Installation notes:
 
 * if installing individual components (instead of `@heroui/react`), you need to first install the following:
