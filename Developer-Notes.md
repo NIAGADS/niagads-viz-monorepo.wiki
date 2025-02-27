@@ -52,7 +52,7 @@ You must update the `tailwind.config.js` file and explicitly include the `@herou
 
 The `heroui` plugin also needs to be added.
 
-* if using individual components
+* if using individual components (e.g., below: Button, Snippet, Code, Input)
 
 ```javascript
 const {heroui} = require("@heroui/theme");
@@ -67,6 +67,8 @@ module.exports = {
     plugins: [heroui()],
 };
 ```
+
+> Don't forget to come back to this and add new components as need to the context regexp.
 
 * if using `@heroui/react`, you only need to add the following to the context:
 
